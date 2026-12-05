@@ -1,4 +1,10 @@
 # Michigan Bridge Condition Change Analysis (2019--2025)
+## Live Interactive Dashboard
+
+[![Open in Streamlit](https://static.streamlit.io/badges/streamlit_badge_black_white.svg)](https://michigan-bridge-condition-analysis.streamlit.app/)
+
+Explore Michigan bridge condition changes, interactive maps, traffic patterns, and maintenance priorities through the live dashboard.
+
 
 ### Interactive GIS Dashboard \| Python \| Transportation Infrastructure Analysis
 
